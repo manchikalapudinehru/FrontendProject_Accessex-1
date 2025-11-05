@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Web Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Responsive Web Page</h1>
+    <p class="subtitle">Mobile-friendly layout example</p>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <!-- Responsive image -->
+      <picture>
+        <source media="(max-width: 600px)" srcset="images/hero-small.jpg" />
+        <source media="(max-width: 1200px)" srcset="images/hero-medium.jpg" />
+        <img src="images/hero-large.jpg" alt="Nature Landscape" class="responsive-img" />
+      </picture>
+
+      <div class="hero-text">
+        <h2>Resize your screen!</h2>
+        <p>This page automatically adapts to mobile, tablet, and desktop screens.</p>
+        <a class="cta" href="#features">Learn More</a>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <article class="feature">
+        <h3>Responsive Design</h3>
+        <p>Adapts to all screen sizes using media queries.</p>
+      </article>
+      <article class="feature">
+        <h3>External CSS</h3>
+        <p>Clean structure with linked stylesheet.</p>
+      </article>
+      <article class="feature">
+        <h3>Git Tracking</h3>
+        <p>Version control for every change you make.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Created by: manchikalapudinehru</p>
+  </footer>
+</body>
+</html>
